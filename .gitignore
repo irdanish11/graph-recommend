@@ -1,3 +1,7 @@
 dataset
 radius-path_len-avg_clustering.png
 old/
+
+__pycache__/
+*.pyc
+.idea/
